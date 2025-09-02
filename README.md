@@ -2,7 +2,7 @@
 
 > YouTube 동영상의 썸네일을 다양한 해상도로 추출하고 다운로드할 수 있는 웹 애플리케이션
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/youtube-thumbnail-extractor)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Kevin-Kor/youtube-thumbnail-extractor)
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.0.3-black?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -37,7 +37,7 @@
 ### 설치
 ```bash
 # 저장소 복제
-git clone https://github.com/your-username/youtube-thumbnail-extractor.git
+git clone https://github.com/Kevin-Kor/youtube-thumbnail-extractor.git
 cd youtube-thumbnail-extractor
 
 # 의존성 설치
@@ -135,7 +135,7 @@ const getThumbnailUrls = (videoId: string) => ({
 ### Vercel 배포 (권장)
 
 #### 원클릭 배포
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/youtube-thumbnail-extractor)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Kevin-Kor/youtube-thumbnail-extractor)
 
 #### 수동 배포
 1. Vercel 계정에 로그인
